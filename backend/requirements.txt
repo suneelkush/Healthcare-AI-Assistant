@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-core
+sentence-transformers
+faiss-cpu
+pydantic
+python-dotenv
+ollama
+python-multipart

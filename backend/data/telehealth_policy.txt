@@ -1,0 +1,3 @@
+Patients can request medication refills through telehealth consultations if the medication is already prescribed and does not require a physical examination.
+
+Emergency symptoms such as chest pain or breathing difficulty should not be handled through telehealth.
